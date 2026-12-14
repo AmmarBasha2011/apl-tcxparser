@@ -1,0 +1,20 @@
+{
+  "name": "tcxparser",
+  "package": "python-tcxparser",
+  "version": "1.0.0",
+  "title": "مكتبة tcxparser للغة APL",
+  "description": "مكتبة tcxparser للغة APL. كلمات عربية للغة APL تلف حزمة tcxparser.",
+  "entry": "tcxparser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-tcxparser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tcxparser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tcxparser"
+}
