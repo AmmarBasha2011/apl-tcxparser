@@ -1,3 +1,5 @@
+Last updated: 2026-12-14
+
 # مكتبة tcxparser للغة APL
 
 مكتبة tcxparser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tcxparser`.
